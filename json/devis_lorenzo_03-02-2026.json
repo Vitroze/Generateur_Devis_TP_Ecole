@@ -1,0 +1,18 @@
+{
+    "company": "Vitroze",
+    "client": "Lorenzo",
+    "date": "03/02/2026",
+    "items": [
+        {
+            "description": "Machin",
+            "quantity": 20,
+            "price": 5.0
+        },
+        {
+            "description": "Test",
+            "quantity": 5,
+            "price": 20.0
+        }
+    ],
+    "total": 200.0
+}
